@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sabish Jisho S | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+header {
+    background: #080808;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 9%;
+    background: linear-gradient(90deg, #111, #292929);
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #e50914;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.profile-img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e50914;
+    box-shadow: 0 0 25px #e50914;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    border-left: 5px solid #e50914;
+    padding-left: 15px;
+}
+
+.about p {
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #242424;
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.card {
+    background: #242424;
+    padding: 25px;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.03);
+    background: #303030;
+    border: 1px solid #e50914;
+    box-shadow: 0 10px 30px rgba(229, 9, 20, 0.25);
+}
+
+
+.card h3 {
+    color: #e50914;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+/* CONTACT */
+
+.contact a {
+    color: #ff5555;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #080808;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .profile-img {
+        width: 180px;
+        height: 180px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <div class="logo">SABISH.</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#internship">Internship</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero">
+
+    <div class="hero-content">
+
+        <h2>WELCOME TO MY PORTFOLIO</h2>
+
+        <h1>Hi, I'm Sabish Jisho S</h1>
+
+        <h2>AI & Data Science Student</h2>
+
+        <p>
+            Second-year B.Tech Artificial Intelligence
+            and Data Science student at St. Joseph's
+            Institute of Technology, Chennai.
+            Passionate about Artificial Intelligence,
+            Data Science and emerging technologies.
+        </p>
+
+        <a href="#projects" class="btn">
+            Explore My Work
+        </a>
+
+    </div>
+
+ <img
+    src="./image/sabish.jpg.jpeg"
+    alt="Sabish Jisho"
+    class="profile-img"
+>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am Sabish Jisho S, a second-year B.Tech
+        Artificial Intelligence and Data Science
+        student at St. Joseph's Institute of Technology.
+
+        I have a strong interest in Artificial Intelligence,
+        Data Science, programming and emerging technologies.
+
+        I continuously develop my technical knowledge
+        through certifications, internships and practical projects.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Beginner Level</p>
+        </div>
+
+        <div class="card">
+            <h3>C Programming</h3>
+            <p>Basic Level</p>
+        </div>
+
+        <div class="card">
+            <h3>SQL</h3>
+            <p>Basic Level</p>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <p>Data Structures and Algorithms Coursework</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERNSHIP -->
+
+<section id="internship">
+
+    <h2>Internship Experience</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Data Science Intern</h3>
+
+            <p>
+                <strong>Thiranex EduTech LLP</strong>
+                <br><br>
+                14 June 2026 – 13 July 2026
+                <br><br>
+                Remote / Project-Based Internship
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>Featured Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>CampusShield AI</h3>
+
+            <p>
+                An AI-based smart campus platform
+                designed to identify fake placement
+                offers, suspicious internship messages,
+                misleading announcements and unsafe links.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Agro Hydrogel</h3>
+
+            <p>
+                Ongoing project exploring water-absorbing
+                polymer technology for soil moisture
+                retention and sustainable agriculture.
+            </p>
+
+            <br>
+
+            <strong style="color:#ff5555;">
+                Currently Working
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2>Education</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>B.Tech – AI & Data Science</h3>
+
+            <p>
+                St. Joseph's Institute of Technology
+                <br><br>
+                Chennai
+                <br><br>
+                Currently Pursuing – 2nd Year
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <h2>Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Data Structures and Algorithms using Java</h3>
+
+            <p>
+                Infosys Springboard
+                <br><br>
+                15 October 2026
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Oracle Certified Foundations Associate – Agentic AI</h3>
+
+            <p>
+                Oracle University
+                <br><br>
+                22 September 2026
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+    <h2>Achievements</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>VMedithon 3.0</h3>
+
+            <p>
+                Participation
+                <br><br>
+                VIT Chennai
+                <br><br>
+                Team: Straw hatz
+                <br>
+                15–16 September 2026
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Email</h3>
+
+            <p>
+                <a href="mailto:sabishjisho0@gmail.com">
+                    sabishjisho0@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>LinkedIn</h3>
+
+            <p>
+                <a
+                href="https://linkedin.com/in/sabish-jisho-s-670056401"
+                target="_blank">
+                Visit My LinkedIn
+                </a>
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>GitHub</h3>
+
+            <p>
+                <a
+                href="https://github.com/sabishjisho0-bit"
+                target="_blank">
+                Visit My GitHub
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Sabish Jisho S | Personal Portfolio</p>
+
+    <p>Designed with passion and creativity.</p>
+
+</footer>
+
+</body>
+</html>
